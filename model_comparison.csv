@@ -1,0 +1,4 @@
+,RMSE,R2 Score,MAE,Train RMSE,Train R2
+Decision Tree,0.7242,0.5997,0.5223,0.6959,0.6377
+Ridge Regression,0.7456,0.5758,0.5332,0.7197,0.6126
+Linear Regression,0.7456,0.5758,0.5332,0.7197,0.6126
